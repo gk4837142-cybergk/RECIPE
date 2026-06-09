@@ -1,0 +1,14 @@
+# Ignore Python cache
+*.pyc
+__pycache__/
+
+# Ignore Django database
+db.sqlite3
+
+# Ignore environment folder
+/venv
+/.venv
+
+# Ignore IDE/project settings
+.vscode/
+*.log

@@ -1,0 +1,7 @@
+{% extends "recipe/base.html" %}
+{% block content %}
+<!-- Page-specific content here -->
+{% endblock %}
+
+return render(request, "recipe/list.html", {"recipes": RECIPES})
+
